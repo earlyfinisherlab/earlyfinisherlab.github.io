@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 405,
+  "count": 414,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -2996,6 +2996,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Halloween-Logic-Puzzles-5th-Grade-Brain-Teasers-Early-Finishers-Enrichment-17467758"
     },
     {
+      "sku": "decimal-money-logic-g5",
+      "title": "Add and Subtract Decimals Logic Puzzles 5th Grade | Puzzles | Early Finishers",
+      "type": "Logic grid puzzles",
+      "grades": "Grade 5",
+      "subject": "Other (Math)",
+      "price_usd": 4.99,
+      "pages": 19,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "10 printable logic grid puzzles with a farmers market theme, for grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/decimal-money-logic-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Add-and-Subtract-Decimals-Logic-Puzzles-5th-Grade-Puzzles-Early-Finishers-18480614"
+    },
+    {
       "sku": "decimal-place-value-logic-g5",
       "title": "Decimal Place Value Logic Puzzles 5th Grade | Brain Teasers | Early Finishers",
       "type": "Logic grid puzzles",
@@ -5432,6 +5448,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Place-Value-Game-Place-Value-Games-2nd-Grade-Expanded-Form-17995225"
     },
     {
+      "sku": "easter-i-have-who-has-rounding-g3",
+      "title": "Easter Math Games 3rd Grade | I Have Who Has Rounding to the Nearest 10 and 100",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 3",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.NBT.A.1"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "An Easter whole-class rounding game for 3rd grade. \"I have 540. Who has 537 rounded to the nearest 10?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/easter-i-have-who-has-rounding-g3.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Easter-Math-Games-3rd-Grade-I-Have-Who-Has-Rounding-to-the-Nearest-10-and-100-18480652"
+    },
+    {
       "sku": "i-have-who-has-3-digit-add-subtract-g3",
       "title": "I Have Who Has 3 Digit Addition Games & 3 Digit Subtraction Game | 3rd Grade",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -5593,6 +5625,24 @@
       "summary": "A whole-class rounding game for 4th grade. \"I have 4,700. Who has 6,481 rounded to the nearest 1,000?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-rounding-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Rounding-Game-4th-Grade-Round-to-the-Nearest-10-100-1000-18065183"
+    },
+    {
+      "sku": "100th-day-i-have-who-has-add-subtract-g12",
+      "title": "100th Day of School Math Game | I Have Who Has Add and Subtract Within 100",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "1.NBT.C.4",
+        "1.NBT.C.6",
+        "2.NBT.B.5"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "A 100th Day of School whole-class addition & subtraction within 100 game for 1st and 2nd grade. \"I have 64. Who has 27 + 38?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/100th-day-i-have-who-has-add-subtract-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/100th-Day-of-School-Math-Game-I-Have-Who-Has-Add-and-Subtract-Within-100-18480510"
     },
     {
       "sku": "i-have-who-has-add-subtract-within-20-g12",
@@ -5913,6 +5963,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Long-Division-With-2-Digit-Divisors-5th-Grade-Worksheets-18239006"
     },
     {
+      "sku": "100th-day-math-mazes-add-subtract-within-100-g12",
+      "title": "100th Day of School Math Mazes | Add and Subtract Within 100 1st 2nd Grade",
+      "type": "Self-checking math mazes",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "2.NBT.B.5"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Self-checking math mazes: Add & Subtract Within 100, 1st and 2nd Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/100th-day-math-mazes-add-subtract-within-100-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/100th-Day-of-School-Math-Mazes-Add-and-Subtract-Within-100-1st-2nd-Grade-18480527"
+    },
+    {
       "sku": "math-mazes-add-subtract-within-100-g12",
       "title": "Math Mazes Addition and Subtraction Within 100 | 1st & 2nd Grade Worksheets",
       "type": "Self-checking math mazes",
@@ -6164,6 +6230,39 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Division-1-Digit-Divisors-4th-Grade-Camping-Mystery-Pictures-18213528"
     },
     {
+      "sku": "color-by-number-division-with-remainders-g4",
+      "title": "Division with Remainders Color by Number 4th Grade | Color by Remainder",
+      "type": "Color by number math pictures",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "4.NBT.B.6",
+        "4.OA.A.3"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Color by number mystery pictures: Division with Remainders, 4th Grade. Every square on the grid has a division problem with a remainder. Students divide, find the REMAINDER in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-division-with-remainders-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Division-with-Remainders-Color-by-Number-4th-Grade-Color-by-Remainder-18480579"
+    },
+    {
+      "sku": "color-by-number-equivalent-fractions-g4",
+      "title": "Equivalent Fractions Color by Number 4th Grade | Fruit Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "4.NF.A.1"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Color by number mystery pictures: Equivalent Fractions, 4th Grade. Every square on the grid has a pair of fractions with one missing number (2/3=?/12). Students find the number that makes the fractions equal, find it in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-equivalent-fractions-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Equivalent-Fractions-Color-by-Number-4th-Grade-Fruit-Mystery-Pictures-18480601"
+    },
+    {
       "sku": "color-by-number-multiply-2-digit-by-1-digit-g4",
       "title": "Color by Number Multiplying 2-Digit by 1-Digit | 4th Grade Mystery Pictures",
       "type": "Color by number math pictures",
@@ -6178,6 +6277,22 @@
       "summary": "Color by number mystery pictures: 2-Digit by 1-Digit Multiplication, 4th Grade. Every square on the grid has a multiplication problem. Students solve it, find the product in the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-multiply-2-digit-by-1-digit-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Multiplying-2-Digit-by-1-Digit-4th-Grade-Mystery-Pictures-18213542"
+    },
+    {
+      "sku": "color-by-number-adding-subtracting-decimals-g5",
+      "title": "Adding and Subtracting Decimals Color by Number 5th Grade | Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Color by number mystery pictures: Adding & Subtracting Decimals, 5th Grade. Every square on the grid has a decimal problem. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-adding-subtracting-decimals-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Adding-and-Subtracting-Decimals-Color-by-Number-5th-Grade-Mystery-Pictures-18480561"
     },
     {
       "sku": "christmas-color-by-number-add-subtract-within-20-g12",
@@ -6314,6 +6429,23 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Multiplication-3rd-Grade-Color-by-Product-Mystery-Pictures-18023641"
     },
     {
+      "sku": "easter-color-by-number-division-facts-g34",
+      "title": "Easter Color by Number Division Facts | 3rd & 4th Grade Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.OA.C.7",
+        "3.OA.B.6"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Color by number mystery pictures: Division Facts, 3rd and 4th Grade. Every square on the grid has a division fact. Students solve it, find the quotient in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/easter-color-by-number-division-facts-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Easter-Color-by-Number-Division-Facts-3rd-4th-Grade-Mystery-Pictures-18480631"
+    },
+    {
       "sku": "thanksgiving-color-by-number-multiplication-g34",
       "title": "Thanksgiving Color by Number Multiplication | 3rd & 4th Grade Mystery Pictures",
       "type": "Color by number math pictures",
@@ -6345,6 +6477,23 @@
       "summary": "Color by number mystery pictures: division Facts, 3rd and 4th Grade. Every square on the grid has a division fact. Students solve it, find the quotient in the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/winter-color-by-number-division-facts-g34.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Winter-Color-by-Number-Division-Facts-3rd-4th-Grade-Mystery-Pictures-18213567"
+    },
+    {
+      "sku": "color-by-number-2-digit-by-2-digit-multiplication-g45",
+      "title": "2 Digit by 2 Digit Multiplication Color by Number | 4th & 5th Grade",
+      "type": "Color by number math pictures",
+      "grades": "Grades 4-5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "4.NBT.B.5",
+        "5.NBT.B.5"
+      ],
+      "listed_on": "2026-11-24",
+      "summary": "Color by number mystery pictures: 2-Digit by 2-Digit Multiplication, 4th and 5th Grade. Every square on the grid has a multiplication problem. Students solve it, find the product in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-2-digit-by-2-digit-multiplication-g45.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/2-Digit-by-2-Digit-Multiplication-Color-by-Number-4th-5th-Grade-18480546"
     },
     {
       "sku": "color-by-number-add-subtract-within-10-gk1",
