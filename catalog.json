@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 414,
+  "count": 425,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -335,6 +335,27 @@
       "summary": "20 printable cross-number puzzles (math crosswords) for grade 2.",
       "page_url": "https://earlyfinisherlab.github.io/p/pizza-party-crossnumber-g2.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Crossword-Puzzles-2nd-Grade-Math-Review-Vol-9-Early-Finishers-Enrichment-17736671"
+    },
+    {
+      "sku": "robot-club-spiral-g2",
+      "title": "Spiral Review 2nd Grade Math Crossword Puzzles Vol 2 | Early Finishers",
+      "type": "Math crossword puzzles (cross-number)",
+      "grades": "Grade 2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 28,
+      "standards": [
+        "2.MD.C.8",
+        "2.NBT.A.1",
+        "2.NBT.A.3",
+        "2.NBT.A.4",
+        "2.NBT.B.5",
+        "2.NBT.B.6"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "20 printable cross-number puzzles (math crosswords) for grade 2.",
+      "page_url": "https://earlyfinisherlab.github.io/p/robot-club-spiral-g2.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Spiral-Review-2nd-Grade-Math-Crossword-Puzzles-Vol-2-Early-Finishers-18541877"
     },
     {
       "sku": "science-fair-crossnumber-g2",
@@ -1865,6 +1886,33 @@
       "summary": "20 printable cross-number puzzles (math crosswords) for grade 5.",
       "page_url": "https://earlyfinisherlab.github.io/p/museum-trip-crossnumber-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Crossword-Puzzles-5th-Grade-Math-Review-Vol-10-Early-Finishers-Enrichment-17826755"
+    },
+    {
+      "sku": "nature-hike-spiral-g5",
+      "title": "Spiral Review 5th Grade Math Crossword Puzzles Vol 2 | Early Finishers",
+      "type": "Math crossword puzzles (cross-number)",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 28,
+      "standards": [
+        "2.NBT.A.1",
+        "2.NBT.A.3",
+        "2.NBT.A.4",
+        "3.NBT.A.2",
+        "3.OA.D.9",
+        "4.NBT.A.2",
+        "4.NBT.B.4",
+        "4.NBT.B.5",
+        "4.OA.C.5",
+        "5.NBT.B.5",
+        "5.NBT.B.6",
+        "5.OA.A.1"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "20 printable cross-number puzzles (math crosswords) for grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/nature-hike-spiral-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Spiral-Review-5th-Grade-Math-Crossword-Puzzles-Vol-2-Early-Finishers-18541833"
     },
     {
       "sku": "number-lab-crossnumber-g5",
@@ -5384,6 +5432,46 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Factors-and-Multiples-Math-Mystery-4th-Grade-Prime-Composite-Math-Project-17898714"
     },
     {
+      "sku": "pirate-cove-mystery-division-g4",
+      "title": "Long Division Math Mystery 4th Grade | Real World Math Project & Remainders",
+      "type": "Real-world math projects",
+      "grades": "Grade 4",
+      "subject": [
+        "Basic Operations",
+        "Numbers"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "4.NBT.B.6",
+        "4.OA.A.3"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "Turn long division into a mystery your 4th graders will want to finish. Someone took the golden compass from the captain's cabin - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/pirate-cove-mystery-division-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Long-Division-Math-Mystery-4th-Grade-Real-World-Math-Project-Remainders-18541846"
+    },
+    {
+      "sku": "pizza-shop-mystery-decimals-g5",
+      "title": "Decimals Math Mystery 5th Grade | Real World Math Project & Money Word Problems",
+      "type": "Real-world math projects",
+      "grades": "Grade 5",
+      "subject": [
+        "Decimals",
+        "Basic Operations"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "5.NBT.B.7",
+        "5.NBT.A.2"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "Turn decimal operations into a mystery your 5th graders will want to finish. Someone took the secret sauce recipe from the pizza shop - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/pizza-shop-mystery-decimals-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Decimals-Math-Mystery-5th-Grade-Real-World-Math-Project-Money-Word-Problems-18541864"
+    },
+    {
       "sku": "math-mystery-bundle-g3",
       "title": "Puzzle Bundle (4 Packs) Grade 3 | Early Finishers Enrichment",
       "type": "Real-world math projects",
@@ -5562,6 +5650,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multi-Digit-Addition-and-Subtraction-Game-4th-Grade-Math-Game-18065174"
     },
     {
+      "sku": "i-have-who-has-equivalent-fractions-g4",
+      "title": "I Have Who Has Equivalent Fractions Game 4th Grade | Simplest Form Fractions",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "4.NF.A.1"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "A whole-class equivalent fractions game for 4th grade. \"I have 9/12. Who has 2/5 in tenths?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-equivalent-fractions-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Equivalent-Fractions-Game-4th-Grade-Simplest-Form-Fractions-18541715"
+    },
+    {
       "sku": "i-have-who-has-long-division-g4",
       "title": "I Have Who Has Division Game 4th Grade | Long Division Without Remainders",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -5625,6 +5729,54 @@
       "summary": "A whole-class rounding game for 4th grade. \"I have 4,700. Who has 6,481 rounded to the nearest 1,000?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-rounding-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Rounding-Game-4th-Grade-Round-to-the-Nearest-10-100-1000-18065183"
+    },
+    {
+      "sku": "i-have-who-has-decimals-add-subtract-g5",
+      "title": "I Have Who Has Decimals Game 5th Grade | Adding and Subtracting Decimals",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "A whole-class adding & subtracting decimals game for 5th grade. \"I have 6.4. Who has 3.85 + 2.7?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-decimals-add-subtract-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Decimals-Game-5th-Grade-Adding-and-Subtracting-Decimals-18541697"
+    },
+    {
+      "sku": "i-have-who-has-multiplying-decimals-g5",
+      "title": "I Have Who Has Multiplying Decimals Game 5th Grade | Decimal Multiplication",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 20,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "A whole-class multiplying decimals game for 5th grade. \"I have 2.4. Who has 0.75 x 6?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-multiplying-decimals-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multiplying-Decimals-Game-5th-Grade-Decimal-Multiplication-18541733"
+    },
+    {
+      "sku": "i-have-who-has-order-of-operations-g5",
+      "title": "I Have Who Has Order of Operations Game 5th Grade | With and Without Parentheses",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 21,
+      "standards": [
+        "5.OA.A.1"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "A whole-class order of operations game for 5th grade. \"I have 26. Who has (4 + 5) x 3?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-order-of-operations-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Order-of-Operations-Game-5th-Grade-With-and-Without-Parentheses-18541748"
     },
     {
       "sku": "100th-day-i-have-who-has-add-subtract-g12",
@@ -5915,6 +6067,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Division-With-1-Digit-Divisors-4th-Grade-Division-Worksheets-18018504"
     },
     {
+      "sku": "math-mazes-equivalent-fractions-g4",
+      "title": "Equivalent Fractions Maze 4th Grade | Math Mazes Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "4.NF.A.1"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "Self-checking math mazes: Equivalent Fractions, 4th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-equivalent-fractions-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Equivalent-Fractions-Maze-4th-Grade-Math-Mazes-Worksheets-18541763"
+    },
+    {
       "sku": "math-mazes-2-digit-by-2-digit-multiplication-g5",
       "title": "Math Mazes 2-Digit by 2-Digit Multiplication | 5th Grade Worksheets",
       "type": "Self-checking math mazes",
@@ -5961,6 +6129,38 @@
       "summary": "Self-checking math mazes: division With 2-Digit Divisors, 5th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
       "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-division-2-digit-divisors-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Long-Division-With-2-Digit-Divisors-5th-Grade-Worksheets-18239006"
+    },
+    {
+      "sku": "math-mazes-multiplying-decimals-g5",
+      "title": "Math Mazes Multiplying Decimals | 5th Grade Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "Self-checking math mazes: Multiplying Decimals, 5th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-multiplying-decimals-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Multiplying-Decimals-5th-Grade-Worksheets-18541777"
+    },
+    {
+      "sku": "math-mazes-order-of-operations-g5",
+      "title": "Order of Operations Maze 5th Grade | No Exponents Math Mazes Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "5.OA.A.1"
+      ],
+      "listed_on": "2026-11-28",
+      "summary": "Self-checking math mazes: Order of Operations, 5th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-order-of-operations-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Order-of-Operations-Maze-5th-Grade-No-Exponents-Math-Mazes-Worksheets-18541799"
     },
     {
       "sku": "100th-day-math-mazes-add-subtract-within-100-g12",
