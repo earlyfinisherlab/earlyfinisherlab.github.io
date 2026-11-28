@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 425,
+  "count": 435,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -856,6 +856,28 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Winter-Math-Crossword-Puzzles-3rd-Grade-Early-Finishers-Enrichment-17499914"
     },
     {
+      "sku": "stpatricks-party-crossnumber-g3",
+      "title": "St. Patrick's Day Math Crossword Puzzles 3rd Grade | Early Finishers Enrichment",
+      "type": "Math crossword puzzles (cross-number)",
+      "grades": "Grade 3",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 28,
+      "standards": [
+        "2.MD.C.8",
+        "2.NBT.A.1",
+        "2.NBT.A.3",
+        "2.NBT.A.4",
+        "3.NBT.A.2",
+        "3.OA.C.7",
+        "3.OA.D.9"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "20 printable St. Patrick's Day math crossword puzzles (cross-number) for grade 3.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-party-crossnumber-g3.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Crossword-Puzzles-3rd-Grade-Early-Finishers-Enrichment-18542582"
+    },
+    {
       "sku": "valentine-party-crossnumber-g3",
       "title": "Valentine's Day Math Crossword Puzzles 3rd Grade | Early Finishers Enrichment",
       "type": "Math crossword puzzles (cross-number)",
@@ -1446,6 +1468,33 @@
       "summary": "20 printable cross-number puzzles (math crosswords) for grade 4.",
       "page_url": "https://earlyfinisherlab.github.io/p/space-camp-crossnumber-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Crossword-Puzzles-4th-Grade-Math-Review-Vol-14-Early-Finishers-Enrichment-18239035"
+    },
+    {
+      "sku": "stpatricks-party-crossnumber-g4",
+      "title": "St. Patrick's Day Math Crossword Puzzles 4th Grade | Early Finishers Enrichment",
+      "type": "Math crossword puzzles (cross-number)",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 28,
+      "standards": [
+        "2.MD.C.8",
+        "2.NBT.A.1",
+        "2.NBT.A.3",
+        "2.NBT.A.4",
+        "3.NBT.A.2",
+        "3.OA.C.7",
+        "3.OA.D.9",
+        "4.NBT.A.2",
+        "4.NBT.B.4",
+        "4.NBT.B.5",
+        "4.NBT.B.6",
+        "4.OA.C.5"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "20 printable St. Patrick's Day math crossword puzzles (cross-number) for grade 4.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-party-crossnumber-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Crossword-Puzzles-4th-Grade-Early-Finishers-Enrichment-18542603"
     },
     {
       "sku": "talent-show-addsub-g4",
@@ -3633,6 +3682,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Logic-Puzzles-Early-Finishers-Enrichment-Space-Camp-Brain-Teasers-Grades-2-3-18239043"
     },
     {
+      "sku": "stpatricks-party-logic-g23",
+      "title": "St. Patrick's Day Logic Puzzles Grades 2-3 | Brain Teasers | Early Finishers",
+      "type": "Logic grid puzzles",
+      "grades": "Grades 2-3",
+      "subject": "Other (Math)",
+      "price_usd": 4.99,
+      "pages": 19,
+      "standards": [],
+      "listed_on": "2026-11-29",
+      "summary": "10 printable St. Patrick's Day logic grid puzzles with a shamrock party theme, for grades 2-3.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-party-logic-g23.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Logic-Puzzles-Grades-2-3-Brain-Teasers-Early-Finishers-18542633"
+    },
+    {
       "sku": "talent-show-logic-g23",
       "title": "Logic Puzzles Early Finishers | Talent Show Brain Teasers Grids | Grades 2-3",
       "type": "Logic grid puzzles",
@@ -4185,6 +4248,20 @@
       "summary": "10 printable logic grid puzzles with a space camp theme, for grades 4-6.",
       "page_url": "https://earlyfinisherlab.github.io/p/space-camp-logic-g46.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Logic-Puzzles-Early-Finishers-Enrichment-Space-Camp-Brain-Teasers-Grades-4-6-17940044"
+    },
+    {
+      "sku": "stpatricks-party-logic-g46",
+      "title": "St. Patrick's Day Logic Puzzles Grades 4-6 | Brain Teasers | Early Finishers",
+      "type": "Logic grid puzzles",
+      "grades": "Grades 4-6",
+      "subject": "Other (Math)",
+      "price_usd": 4.99,
+      "pages": 19,
+      "standards": [],
+      "listed_on": "2026-11-29",
+      "summary": "10 printable St. Patrick's Day logic grid puzzles with a shamrock party theme, for grades 4-6.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-party-logic-g46.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Logic-Puzzles-Grades-4-6-Brain-Teasers-Early-Finishers-18542645"
     },
     {
       "sku": "talent-show-logic-g46",
@@ -5452,6 +5529,27 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Long-Division-Math-Mystery-4th-Grade-Real-World-Math-Project-Remainders-18541846"
     },
     {
+      "sku": "toy-workshop-mystery-mult-g4",
+      "title": "Multi-Digit Multiplication Math Mystery 4th Grade | Real World Math Project",
+      "type": "Real-world math projects",
+      "grades": "Grade 4",
+      "subject": [
+        "Basic Operations",
+        "Numbers"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "4.NBT.B.5",
+        "4.OA.A.3",
+        "4.MD.A.2"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "Turn multi-digit multiplication into a mystery your 4th graders will want to finish. Someone took the golden teddy bear from the toy workshop - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/toy-workshop-mystery-mult-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Multi-Digit-Multiplication-Math-Mystery-4th-Grade-Real-World-Math-Project-18542656"
+    },
+    {
       "sku": "pizza-shop-mystery-decimals-g5",
       "title": "Decimals Math Mystery 5th Grade | Real World Math Project & Money Word Problems",
       "type": "Real-world math projects",
@@ -5470,6 +5568,25 @@
       "summary": "Turn decimal operations into a mystery your 5th graders will want to finish. Someone took the secret sauce recipe from the pizza shop - and the only way to find the thief is to do the math.",
       "page_url": "https://earlyfinisherlab.github.io/p/pizza-shop-mystery-decimals-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Decimals-Math-Mystery-5th-Grade-Real-World-Math-Project-Money-Word-Problems-18541864"
+    },
+    {
+      "sku": "science-fair-mystery-fractions-g5",
+      "title": "Fractions Math Mystery 5th Grade | Adding & Subtracting Unlike Denominators",
+      "type": "Real-world math projects",
+      "grades": "Grade 5",
+      "subject": [
+        "Fractions"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "5.NF.A.1",
+        "5.NF.A.2"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "Turn adding and subtracting fractions with unlike denominators into a mystery your 5th graders will want to finish. Someone took the first prize trophy from the science fair - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/science-fair-mystery-fractions-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Fractions-Math-Mystery-5th-Grade-Adding-Subtracting-Unlike-Denominators-18542509"
     },
     {
       "sku": "math-mystery-bundle-g3",
@@ -5847,6 +5964,23 @@
       "summary": "A whole-class multiplication facts game for 3rd and 4th grade. \"I have 24. Who has 7 x 8?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-multiplication-g34.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multiplication-Games-3rd-Grade-Math-Fact-Fluency-Games-17995216"
+    },
+    {
+      "sku": "stpatricks-i-have-who-has-mult-div-g34",
+      "title": "St. Patrick's Day Math Games | I Have Who Has Multiplication Division 3rd 4th",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.OA.C.7",
+        "3.OA.B.6"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "A St. Patrick's Day whole-class multiplication & division game for 3rd and 4th grade. \"I have 56. Who has 72 ÷ 9?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-i-have-who-has-mult-div-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Games-I-Have-Who-Has-Multiplication-Division-3rd-4th-18542544"
     },
     {
       "sku": "thanksgiving-i-have-who-has-mult-div-g34",
@@ -6262,6 +6396,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Subtraction-Across-Zeros-3rd-4th-Grade-Worksheets-18239012"
     },
     {
+      "sku": "stpatricks-math-mazes-multiplication-g34",
+      "title": "St. Patrick's Day Math Mazes Multiplication Facts | 3rd & 4th Grade Activity",
+      "type": "Self-checking math mazes",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "3.OA.C.7"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "Self-checking math mazes: Multiplication Facts, 3rd and 4th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-math-mazes-multiplication-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Mazes-Multiplication-Facts-3rd-4th-Grade-Activity-18542565"
+    },
+    {
       "sku": "thanksgiving-math-mazes-multiplication-g34",
       "title": "Thanksgiving Math Mazes Multiplication Facts | 3rd & 4th Grade Activity",
       "type": "Self-checking math mazes",
@@ -6564,6 +6714,23 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Place-Value-Expanded-Form-1st-2nd-Grade-Math-Pictures-18213557"
     },
     {
+      "sku": "stpatricks-color-by-number-add-subtract-within-20-g12",
+      "title": "St. Patrick's Day Color by Number Addition and Subtraction | 1st & 2nd Grade",
+      "type": "Color by number math pictures",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "1.OA.C.6",
+        "2.OA.B.2"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "Color by number mystery pictures: Addition & Subtraction Within 20, 1st and 2nd Grade. Every square on the grid has an addition or subtraction fact. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-color-by-number-add-subtract-within-20-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Color-by-Number-Addition-and-Subtraction-1st-2nd-Grade-18542522"
+    },
+    {
       "sku": "valentine-color-by-number-add-subtract-within-20-g12",
       "title": "Valentine's Day Color by Number Addition and Subtraction | 1st & 2nd Grade",
       "type": "Color by number math pictures",
@@ -6644,6 +6811,22 @@
       "summary": "Color by number mystery pictures: Division Facts, 3rd and 4th Grade. Every square on the grid has a division fact. Students solve it, find the quotient in the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/easter-color-by-number-division-facts-g34.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Easter-Color-by-Number-Division-Facts-3rd-4th-Grade-Mystery-Pictures-18480631"
+    },
+    {
+      "sku": "stpatricks-color-by-number-multiplication-g34",
+      "title": "St. Patrick's Day Color by Number Multiplication | 3rd & 4th Grade Math",
+      "type": "Color by number math pictures",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.OA.C.7"
+      ],
+      "listed_on": "2026-11-29",
+      "summary": "Color by number mystery pictures: Multiplication, 3rd and 4th Grade. Every square on the grid has a multiplication fact. Students solve it, find the product in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/stpatricks-color-by-number-multiplication-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Color-by-Number-Multiplication-3rd-4th-Grade-Math-18542532"
     },
     {
       "sku": "thanksgiving-color-by-number-multiplication-g34",
