@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 435,
+  "count": 440,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -91,7 +91,7 @@
     },
     {
       "sku": "costume-party-crossnumber-g2",
-      "title": "Halloween Math Crossword Puzzles 2nd Grade | Early Finishers Sub Plans",
+      "title": "Halloween Math Puzzles 2nd Grade | Crossword Puzzles Math Early Finishers",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 2",
       "subject": "Basic Operations",
@@ -275,7 +275,7 @@
     },
     {
       "sku": "pet-show-crossnumber-g2",
-      "title": "Math Crossword Puzzles 2nd Grade Math Review Vol 3 | Early Finishers Enrichment",
+      "title": "2nd Grade Math Enrichment Puzzles Vol 3 | Crossword Puzzles Math Early Finishers",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 2",
       "subject": "Basic Operations",
@@ -380,7 +380,7 @@
     },
     {
       "sku": "snow-day-crossnumber-g2",
-      "title": "Winter Math Crossword Puzzles 2nd Grade | Early Finishers Enrichment",
+      "title": "Winter Math Puzzles 2nd Grade | Crossword Puzzles Math Early Finishers",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 2",
       "subject": "Basic Operations",
@@ -480,7 +480,7 @@
     },
     {
       "sku": "bake-sale-crossnumber-g3",
-      "title": "Math Crossword Puzzles 3rd Grade Math Review Vol 6 | Early Finishers Enrichment",
+      "title": "3rd Grade Math Enrichment Puzzles Vol 6 | Math Crosswords Early Finisher Math",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 3",
       "subject": "Basic Operations",
@@ -630,7 +630,7 @@
     },
     {
       "sku": "gift-swap-crossnumber-g3",
-      "title": "Christmas Math Crossword Puzzles 3rd Grade | Early Finishers Enrichment",
+      "title": "Christmas Math Puzzles 3rd Grade | Math Crosswords Early Finisher Enrichment",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 3",
       "subject": "Basic Operations",
@@ -652,7 +652,7 @@
     },
     {
       "sku": "library-club-crossnumber-g3",
-      "title": "Math Crossword Puzzles 3rd Grade Math Review Vol 5 | Early Finishers Enrichment",
+      "title": "3rd Grade Math Enrichment Puzzles Vol 5 | Math Crosswords Early Finisher Math",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 3",
       "subject": "Basic Operations",
@@ -813,7 +813,7 @@
     },
     {
       "sku": "science-fair-crossnumber-g3",
-      "title": "Math Crossword Puzzles 3rd Grade Math Review Vol 2 | Early Finishers Enrichment",
+      "title": "3rd Grade Math Enrichment Puzzles Vol 2 | Math Crosswords Early Finisher Math",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 3",
       "subject": "Basic Operations",
@@ -1297,7 +1297,7 @@
     },
     {
       "sku": "number-lab-multiplication-g4",
-      "title": "Multiplication Math Crossword Puzzles 4th Grade | Early Finishers Enrichment",
+      "title": "Multiplication Math Puzzles 4th Grade | Math Crosswords Early Finisher Math",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 4",
       "subject": "Basic Operations",
@@ -1317,7 +1317,7 @@
     },
     {
       "sku": "pet-show-crossnumber-g4",
-      "title": "Math Crossword Puzzles 4th Grade Math Review Vol 3 | Early Finishers Enrichment",
+      "title": "4th Grade Math Enrichment Puzzles Vol 3 | Math Crosswords Early Finisher Math",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 4",
       "subject": "Basic Operations",
@@ -1857,7 +1857,7 @@
     },
     {
       "sku": "gift-swap-crossnumber-g5",
-      "title": "Christmas Math Crossword Puzzles 5th Grade | Early Finishers Enrichment",
+      "title": "Christmas Math Puzzles 5th Grade | Math Crosswords Early Finisher Enrichment",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 5",
       "subject": "Basic Operations",
@@ -2111,7 +2111,7 @@
     },
     {
       "sku": "snow-day-crossnumber-g5",
-      "title": "Winter Math Crossword Puzzles 5th Grade | Early Finishers Enrichment",
+      "title": "Winter Math Puzzles 5th Grade | Math Crosswords Early Finisher Math Enrichment",
       "type": "Math crossword puzzles (cross-number)",
       "grades": "Grade 5",
       "subject": "Basic Operations",
@@ -2809,7 +2809,7 @@
     },
     {
       "sku": "bake-sale-logic-g3",
-      "title": "Logic Puzzles 3rd Grade | Bake Sale Brain Teasers | Gifted Early Finishers",
+      "title": "3rd Grade Brain Teasers | Bake Sale Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 3",
       "subject": "Other (Math)",
@@ -2840,7 +2840,7 @@
     },
     {
       "sku": "field-day-logic-g3",
-      "title": "Logic Puzzles 3rd Grade | Field Day Brain Teasers | Gifted Early Finishers",
+      "title": "3rd Grade Brain Teasers | Field Day Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 3",
       "subject": "Other (Math)",
@@ -2854,7 +2854,7 @@
     },
     {
       "sku": "pet-show-logic-g3",
-      "title": "Logic Puzzles 3rd Grade | Pet Show Brain Teasers | Gifted Early Finishers",
+      "title": "3rd Grade Brain Teasers | Pet Show Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 3",
       "subject": "Other (Math)",
@@ -2868,7 +2868,7 @@
     },
     {
       "sku": "snow-day-winter-g3",
-      "title": "Winter Logic Puzzles 3rd Grade | Snow Day Brain Teasers | Early Finishers",
+      "title": "Winter Brain Teasers 3rd Grade | Snow Day Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 3",
       "subject": "Other (Math)",
@@ -3066,7 +3066,7 @@
     },
     {
       "sku": "class-feast-thanksgiving-g5",
-      "title": "Thanksgiving Logic Puzzles 5th Grade | Brain Teasers | Gifted Early Finishers",
+      "title": "Thanksgiving Brain Teasers 5th Grade | Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 5",
       "subject": "Other (Math)",
@@ -3126,7 +3126,7 @@
     },
     {
       "sku": "egg-hunt-easter-g5",
-      "title": "Easter Logic Puzzles 5th Grade | Egg Hunt Brain Teasers | Early Finishers",
+      "title": "Easter Brain Teasers 5th Grade | Egg Hunt Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grade 5",
       "subject": "Other (Math)",
@@ -3331,7 +3331,7 @@
     },
     {
       "sku": "class-feast-thanksgiving-g23",
-      "title": "Thanksgiving Logic Puzzles Grades 2-3 | Brain Teasers | Gifted Early Finishers",
+      "title": "Thanksgiving Brain Teasers Grades 2-3 | Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3450,7 +3450,7 @@
     },
     {
       "sku": "first-week-backtoschool-g23",
-      "title": "Back to School Logic Puzzles Grades 2-3 | Brain Teasers | Gifted Early Finishers",
+      "title": "Back to School Brain Teasers Grades 2-3 | Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3478,7 +3478,7 @@
     },
     {
       "sku": "garden-day-spring-g23",
-      "title": "Spring Logic Puzzles Grades 2-3 | Garden Day Brain Teasers | Early Finishers",
+      "title": "Spring Brain Teasers Grades 2-3 | Garden Day Logic Puzzles Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3492,7 +3492,7 @@
     },
     {
       "sku": "gift-swap-christmas-g23",
-      "title": "Christmas Logic Puzzles Grades 2-3 | Gift Swap Brain Teasers | Early Finishers",
+      "title": "Christmas Brain Teasers Grades 2-3 | Logic Puzzles for Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3596,7 +3596,7 @@
     },
     {
       "sku": "pizza-party-logic-g23",
-      "title": "Logic Puzzles Early Finishers | Pizza Party Brain Teasers Grids | Grades 2-3",
+      "title": "Grade 2 & 3 Brain Teasers | Pizza Party Logic Puzzles Early Finishers Enrichment",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3655,7 +3655,7 @@
     },
     {
       "sku": "snow-day-winter-g23",
-      "title": "Winter Logic Puzzles Grades 2-3 | Snow Day Brain Teasers | Early Finishers",
+      "title": "Winter Brain Teasers Grades 2-3 | Snow Day Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3759,7 +3759,7 @@
     },
     {
       "sku": "zoo-trip-logic-g23",
-      "title": "Logic Puzzles Early Finishers Enrichment | Zoo Trip Brain Teasers | Grades 2-3",
+      "title": "Grade 2 & 3 Brain Teasers | Zoo Trip Logic Puzzles Early Finishers Enrichment",
       "type": "Logic grid puzzles",
       "grades": "Grades 2-3",
       "subject": "Other (Math)",
@@ -3985,7 +3985,7 @@
     },
     {
       "sku": "class-feast-thanksgiving-g46",
-      "title": "Thanksgiving Logic Puzzles Grades 4-6 | Brain Teasers | Gifted Early Finishers",
+      "title": "Thanksgiving Brain Teasers Grades 4-6 | Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 4-6",
       "subject": "Other (Math)",
@@ -4111,7 +4111,7 @@
     },
     {
       "sku": "gift-swap-christmas-g46",
-      "title": "Christmas Logic Puzzles Grades 4-6 | Gift Swap Brain Teasers | Early Finishers",
+      "title": "Christmas Brain Teasers Grades 4-6 | Logic Puzzles for Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 4-6",
       "subject": "Other (Math)",
@@ -4223,7 +4223,7 @@
     },
     {
       "sku": "snow-day-winter-g46",
-      "title": "Winter Logic Puzzles Grades 4-6 | Snow Day Brain Teasers | Early Finishers",
+      "title": "Winter Brain Teasers Grades 4-6 | Snow Day Logic Puzzles Gifted Early Finishers",
       "type": "Logic grid puzzles",
       "grades": "Grades 4-6",
       "subject": "Other (Math)",
@@ -4881,7 +4881,7 @@
     },
     {
       "sku": "christmas-mystery-graph-g56",
-      "title": "Christmas Coordinate Graphing Mystery Pictures Grades 5-6 | Early Finishers",
+      "title": "Christmas Math Enrichment 5th 6th Grade | Coordinate Graphing Mystery Pictures",
       "type": "Coordinate graphing mystery pictures",
       "grades": "Grades 5-6",
       "subject": "Geometry",
@@ -4901,7 +4901,7 @@
     },
     {
       "sku": "dinosaur-mystery-graph-g56",
-      "title": "Dinosaur Coordinate Graphing Mystery Pictures Grades 5-6 | Early Finishers",
+      "title": "Dinosaur Math Enrichment 5th 6th Grade | Coordinate Graphing Mystery Pictures",
       "type": "Coordinate graphing mystery pictures",
       "grades": "Grades 5-6",
       "subject": "Geometry",
@@ -5161,7 +5161,7 @@
     },
     {
       "sku": "space-mystery-graph-g56",
-      "title": "Space Coordinate Graphing Mystery Pictures Grades 5-6 | Early Finishers",
+      "title": "Space Math Enrichment 5th 6th Grade | Coordinate Graphing Mystery Pictures",
       "type": "Coordinate graphing mystery pictures",
       "grades": "Grades 5-6",
       "subject": "Geometry",
@@ -5261,7 +5261,7 @@
     },
     {
       "sku": "winter-mystery-graph-g56",
-      "title": "Winter Coordinate Graphing Mystery Pictures Grades 5-6 | Early Finishers",
+      "title": "Winter Math Enrichment 5th 6th Grade | Coordinate Graphing Mystery Pictures",
       "type": "Coordinate graphing mystery pictures",
       "grades": "Grades 5-6",
       "subject": "Geometry",
@@ -6075,6 +6075,20 @@
       "summary": "All 4 of the math facts card games (i have, who has?) packs in one download, Grade 4.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-4th-Grade-Math-Games-Bundle-Long-Division-Multiply-Rounding-18252035"
+    },
+    {
+      "sku": "i-have-who-has-bundle-g5",
+      "title": "Puzzle Bundle (3 Packs) Grade 5 | Early Finishers Enrichment",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 5",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-11",
+      "summary": "All 3 of the math facts card games (i have, who has?) packs in one download, Grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Math-Games-5th-Grade-Bundle-Decimals-Order-of-Operations-18717413"
     },
     {
       "sku": "i-have-who-has-bundle-10-g1-g4",
@@ -7276,6 +7290,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/4th-Grade-Multi-Digit-Addition-and-Subtraction-Activities-Early-Finishers-18465396"
     },
     {
+      "sku": "mixed-bundle-g4-equivalent-fractions",
+      "title": "Math Activities Bundle (3 Packs) Grade 4 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grade 4",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-11",
+      "summary": "All 3 of the mixed math activity bundles packs in one download, Grade 4.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g4-equivalent-fractions.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/4th-Grade-Equivalent-Fractions-Activities-Bundle-Game-Maze-Color-by-Number-18717519"
+    },
+    {
       "sku": "mixed-bundle-g4-multi-digit-multiplication",
       "title": "Math Activities Bundle (4 Packs) Grade 4 | Early Finishers Enrichment",
       "type": "Mixed math activity bundles",
@@ -7332,6 +7360,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimals-and-Multi-Digit-Math-Activities-Bundle-Early-Finishers-18393768"
     },
     {
+      "sku": "mixed-bundle-g5-decimals-order-of-operations",
+      "title": "Math Activities Bundle (4 Packs) Grade 5 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grade 5",
+      "subject": "",
+      "price_usd": 12.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-11",
+      "summary": "All 4 of the mixed math activity bundles packs in one download, Grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g5-decimals-order-of-operations.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/5th-Grade-Decimals-Math-Activities-Bundle-Mazes-Color-by-Number-Logic-Puzzles-18717545"
+    },
+    {
       "sku": "mixed-bundle-10-g12",
       "title": "Math Activities Bundle (10 Packs) Grades 1-2 | Early Finishers Enrichment",
       "type": "Mixed math activity bundles",
@@ -7358,6 +7400,20 @@
       "summary": "All 4 of the mixed math activity bundles packs in one download, Grades 1-2.",
       "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g12-add-subtract.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/1st-and-2nd-Grade-Addition-and-Subtraction-Activities-Math-Centers-Bundle-18465339"
+    },
+    {
+      "sku": "mixed-bundle-g12-winter-spring",
+      "title": "Math Activities Bundle (4 Packs) Grades 1-2 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grades 1-2",
+      "subject": "",
+      "price_usd": 11.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-11",
+      "summary": "All 4 of the mixed math activity bundles packs in one download, Grades 1-2.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g12-winter-spring.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Winter-Math-Activities-1st-2nd-Grade-100th-Day-St-Patricks-Add-Subtract-18717497"
     },
     {
       "sku": "mixed-bundle-g3-add-subtract",
@@ -7470,6 +7526,20 @@
       "summary": "All 4 of the mixed math activity bundles packs in one download, Grades 3-4.",
       "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g34-multiplication-division.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Multiplication-and-Division-Facts-Activities-Bundle-3rd-4th-Grade-Math-18393706"
+    },
+    {
+      "sku": "mixed-bundle-stpatricks-g34",
+      "title": "Math Activities Bundle (4 Packs) Grades 3-4 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grades 3-4",
+      "subject": "",
+      "price_usd": 11.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-11",
+      "summary": "All 4 of the mixed math activity bundles packs in one download, Grades 3-4.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-stpatricks-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/St-Patricks-Day-Math-Activities-3rd-4th-Grade-Multiplication-Division-Bundle-18717565"
     },
     {
       "sku": "mixed-bundle-valentine-g34",
