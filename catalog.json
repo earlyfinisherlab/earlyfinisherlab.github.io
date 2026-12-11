@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 446,
+  "count": 452,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -5529,6 +5529,27 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Long-Division-Math-Mystery-4th-Grade-Real-World-Math-Project-Remainders-18541846?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "sweet-shop-mystery-mult-g4",
+      "title": "Valentine's Day Math Mystery 4th Grade | Multi-Digit Multiplication Project",
+      "type": "Real-world math projects",
+      "grades": "Grade 4",
+      "subject": [
+        "Basic Operations",
+        "Numbers"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "4.NBT.B.5",
+        "4.OA.A.3",
+        "4.MD.A.2"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Make Valentine's Day week count with a multi-digit multiplication mystery your 4th graders will want to finish. Someone took the giant chocolate heart from the sweet shop window - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/sweet-shop-mystery-mult-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Math-Mystery-4th-Grade-Multi-Digit-Multiplication-Project-18733340?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "toy-workshop-mystery-mult-g4",
       "title": "Multi-Digit Multiplication Math Mystery 4th Grade | Real World Math Project",
       "type": "Real-world math projects",
@@ -5913,6 +5934,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multiplying-Decimals-Game-5th-Grade-Decimal-Multiplication-18541733?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "i-have-who-has-multiplying-fractions-g5",
+      "title": "I Have Who Has Multiplying Fractions Game 5th Grade | Fraction Multiplication",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.NF.B.4"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "A whole-class multiplying fractions game for 5th grade. \"I have 8/15. Who has 3 x 2/7?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-multiplying-fractions-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multiplying-Fractions-Game-5th-Grade-Fraction-Multiplication-18733253?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "i-have-who-has-order-of-operations-g5",
       "title": "I Have Who Has Order of Operations Game 5th Grade | With and Without Parentheses",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -5962,6 +5999,23 @@
       "summary": "A whole-class addition & subtraction game for 1st and 2nd grade. \"I have 12. Who has 9 + 6?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-add-subtract-within-20-g12.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Addition-and-Subtraction-Within-20-Games-1st-2nd-Grade-17989350?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "i-have-who-has-telling-time-g23",
+      "title": "I Have Who Has Telling Time Game | Elapsed Time 2nd 3rd Grade Math Game",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 2-3",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "2.MD.C.7",
+        "3.MD.A.1"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "A whole-class telling time game for 2nd and 3rd grade. \"I have 7:45. Who has 20 minutes after 4:50?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-telling-time-g23.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Telling-Time-Game-Elapsed-Time-2nd-3rd-Grade-Math-Game-18733276?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "christmas-i-have-who-has-mult-div-g34",
@@ -6266,6 +6320,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Division-With-1-Digit-Divisors-4th-Grade-Division-Worksheets-18018504?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "math-mazes-division-with-remainders-g4",
+      "title": "Math Mazes Division With Remainders | 4th Grade Division Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "4.NBT.B.6"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Self-checking math mazes: Division With Remainders, 4th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-division-with-remainders-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Division-With-Remainders-4th-Grade-Division-Worksheets-18733294?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "math-mazes-equivalent-fractions-g4",
       "title": "Equivalent Fractions Maze 4th Grade | Math Mazes Worksheets",
       "type": "Self-checking math mazes",
@@ -6344,6 +6414,23 @@
       "summary": "Self-checking math mazes: Multiplying Decimals, 5th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
       "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-multiplying-decimals-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Multiplying-Decimals-5th-Grade-Worksheets-18541777?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "math-mazes-multiplying-fractions-by-whole-numbers-g5",
+      "title": "Math Mazes Multiplying Fractions by Whole Numbers | 5th Grade Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "5.NF.B.4",
+        "4.NF.B.4"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Self-checking math mazes: Multiplying Fractions by Whole Numbers, 5th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-multiplying-fractions-by-whole-numbers-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Multiplying-Fractions-by-Whole-Numbers-5th-Grade-Worksheets-18733316?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "math-mazes-order-of-operations-g5",
@@ -6724,6 +6811,23 @@
       "summary": "Color by number mystery pictures: Adding & Subtracting Decimals, 5th Grade. Every square on the grid has a decimal problem. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-adding-subtracting-decimals-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Adding-and-Subtracting-Decimals-Color-by-Number-5th-Grade-Mystery-Pictures-18480561?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "color-by-number-multiplying-fractions-by-whole-numbers-g5",
+      "title": "Multiplying Fractions by Whole Numbers Color by Number | 5th Grade Math",
+      "type": "Color by number math pictures",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.NF.B.4",
+        "4.NF.B.4"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Color by number mystery pictures: Multiplying Fractions by Whole Numbers, 5th Grade. Every square on the grid has a fraction times a whole number (3/4×24). Students find the product, find the range it falls in on the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-multiplying-fractions-by-whole-numbers-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Multiplying-Fractions-by-Whole-Numbers-Color-by-Number-5th-Grade-Math-18733150?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "100th-day-color-by-number-add-subtract-within-100-g12",
