@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 452,
+  "count": 457,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -5486,6 +5486,28 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Multiplication-Math-Mystery-3rd-Grade-Real-World-Math-Project-Word-Problems-17873962?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "valentine-mailbox-mystery-mult-g3",
+      "title": "Valentine's Day Math Mystery 3rd Grade | Multiplication Real World Math Project",
+      "type": "Real-world math projects",
+      "grades": "Grade 3",
+      "subject": [
+        "Basic Operations",
+        "Numbers"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "3.OA.C.7",
+        "3.OA.A.3",
+        "3.NBT.A.3",
+        "3.OA.D.8"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Make Valentine's Day week count with a multiplication mystery your 3rd graders will want to finish. Someone took the class valentine box on the morning of the party - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/valentine-mailbox-mystery-mult-g3.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Math-Mystery-3rd-Grade-Multiplication-Real-World-Math-Project-18733424?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "forest-fair-mystery-factors-g4",
       "title": "Factors and Multiples Math Mystery 4th Grade | Prime & Composite Math Project",
       "type": "Real-world math projects",
@@ -6001,6 +6023,23 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Addition-and-Subtraction-Within-20-Games-1st-2nd-Grade-17989350?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "valentine-i-have-who-has-add-subtract-g12",
+      "title": "Valentine's Day Math Games | I Have Who Has Addition and Subtraction 1st 2nd",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "1.OA.C.6",
+        "2.OA.B.2"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "A Valentine's Day whole-class addition & subtraction game for 1st and 2nd grade. \"I have 13. Who has 8 + 7?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/valentine-i-have-who-has-add-subtract-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Math-Games-I-Have-Who-Has-Addition-and-Subtraction-1st-2nd-18733413?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "i-have-who-has-telling-time-g23",
       "title": "I Have Who Has Telling Time Game | Elapsed Time 2nd 3rd Grade Math Game",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -6480,6 +6519,22 @@
       "summary": "Self-checking math mazes: add & Subtract Within 100, 1st and 2nd Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
       "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-add-subtract-within-100-g12.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Addition-and-Subtraction-Within-100-1st-2nd-Grade-Worksheets-18018940?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "valentine-math-mazes-add-subtract-within-100-g12",
+      "title": "Valentine's Day Math Mazes | Add and Subtract Within 100 1st 2nd Grade",
+      "type": "Self-checking math mazes",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "2.NBT.B.5"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Self-checking math mazes: Add & Subtract Within 100, 1st and 2nd Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/valentine-math-mazes-add-subtract-within-100-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Math-Mazes-Add-and-Subtract-Within-100-1st-2nd-Grade-18733438?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "winter-math-mazes-add-subtract-within-100-g12",
@@ -7064,6 +7119,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Thanksgiving-Color-by-Number-Multiplication-3rd-4th-Grade-Mystery-Pictures-18018973?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "valentine-color-by-number-multiplication-g34",
+      "title": "Valentine's Day Color by Number Multiplication | 3rd & 4th Grade Math",
+      "type": "Color by number math pictures",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.OA.C.7"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Color by number mystery pictures: Multiplication, 3rd and 4th Grade. Every square on the grid has a multiplication fact. Students solve it, find the product in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/valentine-color-by-number-multiplication-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-by-Number-Multiplication-3rd-4th-Grade-Math-18733395?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "winter-color-by-number-division-facts-g34",
       "title": "Winter Color by Number Division Facts | 3rd & 4th Grade Mystery Pictures",
       "type": "Color by number math pictures",
@@ -7113,6 +7184,23 @@
       "summary": "Color by number mystery pictures: addition & Subtraction Within 10, Kindergarten and 1st Grade. Every square on the grid has an addition or subtraction fact. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-add-subtract-within-10-gk1.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Addition-and-Subtraction-Within-10-Kindergarten-1st-Grade-18023576?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "valentine-color-by-number-add-subtract-within-10-gk1",
+      "title": "Valentine's Day Color by Number Add and Subtract Within 10 | Kindergarten 1st",
+      "type": "Color by number math pictures",
+      "grades": "Grades K-1",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "1.OA.C.6",
+        "K.OA.A.5"
+      ],
+      "listed_on": "2026-12-12",
+      "summary": "Color by number mystery pictures: Addition & Subtraction Within 10, Kindergarten and 1st Grade. Every square on the grid has an addition or subtraction fact. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/valentine-color-by-number-add-subtract-within-10-gk1.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-by-Number-Add-and-Subtract-Within-10-Kindergarten-1st-18733378?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "color-by-number-bundle-g12",
