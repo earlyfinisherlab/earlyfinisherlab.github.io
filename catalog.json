@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 473,
+  "count": 478,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -6326,6 +6326,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Math-Games-3rd-Grade-Bundle-Rounding-Multiplication-Division-18368348?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "i-have-who-has-bundle-g3-seasons",
+      "title": "Puzzle Bundle (3 Packs) Grade 3 | Early Finishers Enrichment",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 3",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-15",
+      "summary": "All 3 of the math facts card games (i have, who has?) packs in one download, Grade 3.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-g3-seasons.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Games-Bundle-I-Have-Who-Has-Winter-Groundhog-Day-Easter-18786512?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "i-have-who-has-bundle-g4",
       "title": "Puzzle Bundle (4 Packs) Grade 4 | Early Finishers Enrichment",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -6338,6 +6352,20 @@
       "summary": "All 4 of the math facts card games (i have, who has?) packs in one download, Grade 4.",
       "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-4th-Grade-Math-Games-Bundle-Long-Division-Multiply-Rounding-18252035?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "i-have-who-has-bundle-g4-vol2",
+      "title": "Puzzle Bundle (3 Packs) Grade 4 | Early Finishers Enrichment",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grade 4",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-15",
+      "summary": "All 3 of the math facts card games (i have, who has?) packs in one download, Grade 4.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-g4-vol2.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/4th-Grade-Math-Games-Bundle-I-Have-Who-Has-Fractions-Remainders-Place-Value-18786519?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "i-have-who-has-bundle-g5",
@@ -7900,6 +7928,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Activities-Bundle-Math-Crosswords-Logic-Puzzles-Math-Mazes-18393610?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "mixed-bundle-10-g5-vol2",
+      "title": "Math Activities Bundle (10 Packs) Grade 5 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grade 5",
+      "subject": "",
+      "price_usd": 24.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-15",
+      "summary": "All 10 of the mixed math activity bundles packs in one download, Grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-10-g5-vol2.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/5th-Grade-Math-Activities-Bundle-Fractions-Decimals-Long-Division-10-Packs-18786530?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "mixed-bundle-g5-decimals-multiply-divide",
       "title": "Math Activities Bundle (4 Packs) Grade 5 | Early Finishers Enrichment",
       "type": "Mixed math activity bundles",
@@ -7970,6 +8012,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Winter-Math-Activities-1st-2nd-Grade-100th-Day-St-Patricks-Add-Subtract-18717497?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "mixed-bundle-groundhog-day-g14",
+      "title": "Math Activities Bundle (4 Packs) Grades 1-4 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grades 1-4",
+      "subject": "",
+      "price_usd": 12.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-15",
+      "summary": "All 4 of the mixed math activity bundles packs in one download, Grades 1-4.",
+      "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-groundhog-day-g14.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Groundhog-Day-Math-Activities-Bundle-1st-4th-Grade-Fractions-Math-Mystery-18786552?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "mixed-bundle-g3-add-subtract",
       "title": "Math Activities Bundle (4 Packs) Grades 2-3 | Early Finishers Enrichment",
       "type": "Mixed math activity bundles",
@@ -8038,6 +8094,20 @@
       "summary": "All 3 of the puzzle packs in one download, Grades 2-4.",
       "page_url": "https://earlyfinisherlab.github.io/p/puzzle-packet-bundle-science-g24.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Space-Weather-Dinosaur-Word-Search-Crossword-Bundle-2nd-3rd-4th-Grade-18368499?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "rebus-puzzles-bundle-g26",
+      "title": "Puzzle Bundle (3 Packs) Grades 2-6 | Early Finishers Enrichment",
+      "type": "resource",
+      "grades": "Grades 2-6",
+      "subject": "",
+      "price_usd": 7.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-15",
+      "summary": "All 3 of the puzzle packs in one download, Grades 2-6.",
+      "page_url": "https://earlyfinisherlab.github.io/p/rebus-puzzles-bundle-g26.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Rebus-Puzzles-Bundle-220-Brain-Teasers-With-Answers-Winter-Grades-2-6-18786556?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "mixed-bundle-10-g34",
