@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 492,
+  "count": 495,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -6548,6 +6548,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/I-Have-Who-Has-Multiplication-and-Division-Games-Bundle-3rd-4th-Grade-Math-18252052?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "i-have-who-has-bundle-eoy-g35",
+      "title": "Puzzle Bundle (3 Packs) Grades 3-5 | Early Finishers Enrichment",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 3-5",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-25",
+      "summary": "All 3 of the math facts card games (i have, who has?) packs in one download, Grades 3-5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-bundle-eoy-g35.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/End-of-Year-Math-Review-Games-Bundle-I-Have-Who-Has-3rd-4th-5th-Grade-18964312?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "math-mazes-multiplication-facts-g3",
       "title": "Math Mazes Multiplication Facts | 3rd Grade Multiplication Worksheets",
       "type": "Self-checking math mazes",
@@ -7685,6 +7699,20 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Color-by-Number-Add-and-Subtract-Within-10-Kindergarten-1st-18733378?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "color-by-number-bundle-g5",
+      "title": "Puzzle Bundle (3 Packs) Grade 5 | Early Finishers Enrichment",
+      "type": "Color by number math pictures",
+      "grades": "Grade 5",
+      "subject": "",
+      "price_usd": 9.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-25",
+      "summary": "All 3 of the color by number math pictures packs in one download, Grade 5.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-bundle-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/5th-Grade-Color-by-Number-Bundle-Decimals-and-Order-of-Operations-18964289?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "color-by-number-bundle-g12",
       "title": "Puzzle Bundle (3 Packs) Grades 1-2 | Early Finishers Enrichment",
       "type": "Color by number math pictures",
@@ -8079,6 +8107,20 @@
       "summary": "All 4 of the mixed math activity bundles packs in one download, Grade 3.",
       "page_url": "https://earlyfinisherlab.github.io/p/mixed-bundle-g3-multiplication.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Multiplication-Activities-Bundle-Maze-Game-Logic-Crossword-18393671?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "year-long-bundle-g3",
+      "title": "Math Activities Bundle (20 Packs) Grade 3 | Early Finishers Enrichment",
+      "type": "Mixed math activity bundles",
+      "grades": "Grade 3",
+      "subject": "",
+      "price_usd": 39.99,
+      "pages": null,
+      "standards": [],
+      "listed_on": "2026-12-25",
+      "summary": "All 20 of the mixed math activity bundles packs in one download, Grade 3.",
+      "page_url": "https://earlyfinisherlab.github.io/p/year-long-bundle-g3.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Math-Early-Finishers-Year-Long-Bundle-Games-Puzzles-Centers-Review-18964333?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "mixed-bundle-10-g4",
