@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 484,
+  "count": 492,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -5406,6 +5406,29 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Winter-Coordinate-Graphing-Mystery-Pictures-Bundle-Grades-5-6-Early-Finishers-17845256?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "school-store-mystery-g2",
+      "title": "2nd Grade Math Mystery | Place Value, 2-Digit Addition & Subtraction, Money",
+      "type": "Real-world math projects",
+      "grades": "Grade 2",
+      "subject": [
+        "Basic Operations",
+        "Numbers"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "2.NBT.A.1",
+        "2.NBT.B.5",
+        "2.NBT.B.7",
+        "2.MD.C.8",
+        "2.OA.C.4"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "A 2nd grade math mystery your students will want to finish. Someone took the golden pencil from the school store - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/school-store-mystery-g2.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/2nd-Grade-Math-Mystery-Place-Value-2-Digit-Addition-Subtraction-Money-18963304?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "campground-mystery-frac-g3",
       "title": "Fractions Math Mystery 3rd Grade | Real World Math Project & Fraction Review",
       "type": "Real-world math projects",
@@ -5506,6 +5529,33 @@
       "summary": "Make Valentine's Day week count with a multiplication mystery your 3rd graders will want to finish. Someone took the class valentine box on the morning of the party - and the only way to find the thief is to do the math.",
       "page_url": "https://earlyfinisherlab.github.io/p/valentine-mailbox-mystery-mult-g3.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Valentines-Day-Math-Mystery-3rd-Grade-Multiplication-Real-World-Math-Project-18733424?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "field-day-mystery-eoy-review-g4",
+      "title": "End of Year Math Review 4th Grade Math Mystery | Field Day Test Prep Project",
+      "type": "Real-world math projects",
+      "grades": "Grade 4",
+      "subject": [
+        "Basic Operations",
+        "Numbers",
+        "Fractions"
+      ],
+      "price_usd": 4.99,
+      "pages": 41,
+      "standards": [
+        "4.NBT.A.2",
+        "4.NBT.A.3",
+        "4.NBT.B.5",
+        "4.NBT.B.6",
+        "4.NF.A.1",
+        "4.NF.B.3a",
+        "4.NF.C.5",
+        "4.MD.A.3"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "Review the whole year of 4th grade math with one mystery your students will want to finish. Someone took the Field Day trophy in the last week of school - and the only way to find the thief is to do the math.",
+      "page_url": "https://earlyfinisherlab.github.io/p/field-day-mystery-eoy-review-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/End-of-Year-Math-Review-4th-Grade-Math-Mystery-Field-Day-Test-Prep-Project-18963284?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "forest-fair-mystery-factors-g4",
@@ -6264,6 +6314,23 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Area-and-Perimeter-Game-I-Have-Who-Has-Area-and-Perimeter-3rd-4th-Grade-18786386?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "i-have-who-has-elapsed-time-g34",
+      "title": "Elapsed Time Game | I Have Who Has 3rd 4th Grade Elapsed Time Math Game",
+      "type": "Math facts card games (I Have, Who Has?)",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 24,
+      "standards": [
+        "3.MD.A.1",
+        "4.MD.A.2"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "A whole-class elapsed time game for 3rd and 4th grade. \"I have 5:15. Who has the minutes from 3:47 to 4:12?\" - every student holds a card, listens, and answers in turn until the game comes back round to the START card.",
+      "page_url": "https://earlyfinisherlab.github.io/p/i-have-who-has-elapsed-time-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Elapsed-Time-Game-I-Have-Who-Has-3rd-4th-Grade-Elapsed-Time-Math-Game-18963297?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "i-have-who-has-multiplication-g34",
       "title": "I Have Who Has Multiplication Games 3rd Grade | Math Fact Fluency Games",
       "type": "Math facts card games (I Have, Who Has?)",
@@ -6957,6 +7024,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-2-Digit-Addition-and-Subtraction-2nd-Grade-Math-Worksheets-18023562?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "color-by-number-add-subtract-within-1000-g3",
+      "title": "3-Digit Addition and Subtraction Color by Number | 3rd Grade Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 3",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "3.NBT.A.2"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "Color by number mystery pictures: 3-Digit Addition & Subtraction, 3rd Grade. Every square on the grid has a 3-digit addition or subtraction problem. Students solve it, find the answer in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-add-subtract-within-1000-g3.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/3-Digit-Addition-and-Subtraction-Color-by-Number-3rd-Grade-Mystery-Pictures-18963248?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "color-by-number-multiples-of-10-g3",
       "title": "Color by Number Multiplying by Multiples of 10 | 3rd Grade Color by Product",
       "type": "Color by number math pictures",
@@ -7070,6 +7153,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Color-by-Number-Multiplying-2-Digit-by-1-Digit-4th-Grade-Mystery-Pictures-18213542?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "color-by-number-rounding-4-digit-g4",
+      "title": "Rounding Color by Number 4th Grade | Nearest Thousand & Hundred Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "4.NBT.A.3"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "Color by number mystery pictures: Rounding to the Nearest Thousand and Hundred, 4th Grade. Every square on the grid has a 4-digit number. Students round it, find the rounded number in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-rounding-4-digit-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Rounding-Color-by-Number-4th-Grade-Nearest-Thousand-Hundred-Mystery-Pictures-18963274?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "color-by-number-adding-subtracting-decimals-g5",
       "title": "Adding and Subtracting Decimals Color by Number 5th Grade | Mystery Pictures",
       "type": "Color by number math pictures",
@@ -7102,6 +7201,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/Long-Division-Color-by-Number-2-Digit-Divisors-5th-Grade-Math-Mystery-Pictures-18786379?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "color-by-number-multiplying-decimals-g5",
+      "title": "Multiplying Decimals Color by Number | 5th Grade Math Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "Color by number mystery pictures: Multiplying Decimals, 5th Grade. Every square on the grid has a decimal multiplication problem. Students solve it, find the product in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-multiplying-decimals-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Multiplying-Decimals-Color-by-Number-5th-Grade-Math-Mystery-Pictures-18963253?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "color-by-number-multiplying-fractions-by-whole-numbers-g5",
       "title": "Multiplying Fractions by Whole Numbers Color by Number | 5th Grade Math",
       "type": "Color by number math pictures",
@@ -7117,6 +7232,22 @@
       "summary": "Color by number mystery pictures: Multiplying Fractions by Whole Numbers, 5th Grade. Every square on the grid has a fraction times a whole number (3/4×24). Students find the product, find the range it falls in on the color key, and color the square. When every square is colored, a picture appears.",
       "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-multiplying-fractions-by-whole-numbers-g5.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Multiplying-Fractions-by-Whole-Numbers-Color-by-Number-5th-Grade-Math-18733150?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "color-by-number-order-of-operations-g5",
+      "title": "Order of Operations Color by Number | 5th Grade Math Mystery Pictures",
+      "type": "Color by number math pictures",
+      "grades": "Grade 5",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 19,
+      "standards": [
+        "5.OA.A.1"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "Color by number mystery pictures: Order of Operations, 5th Grade. Every square on the grid has a short expression with two operations. Students work it out in the right order, find the range in the color key, and color the square. When every square is colored, a picture appears.",
+      "page_url": "https://earlyfinisherlab.github.io/p/color-by-number-order-of-operations-g5.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Order-of-Operations-Color-by-Number-5th-Grade-Math-Mystery-Pictures-18963263?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "100th-day-color-by-number-add-subtract-within-100-g12",
@@ -7820,6 +7951,22 @@
       "summary": "A no-prep zoo puzzle packet for early finishers: word searches, crosswords, word scrambles and crack-the-code math pages. Every page is about zoo animals, with two levels so every student in 2nd, 3rd or 4th grade has a page that fits.",
       "page_url": "https://earlyfinisherlab.github.io/p/zoo-puzzle-packet-g24.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Zoo-Animal-Word-Search-Crossword-Math-Puzzles-Early-Finishers-Grades-2-4-18327558?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "after-testing-puzzle-packet-g35",
+      "title": "After State Testing Activities End of Year Word Search & Math Puzzles Grades 3-5",
+      "type": "resource",
+      "grades": "Grades 3-5",
+      "subject": "Vocabulary",
+      "price_usd": 3.99,
+      "pages": 23,
+      "standards": [
+        "3.OA.C.7"
+      ],
+      "listed_on": "2026-12-25",
+      "summary": "A no-prep end-of-year puzzle packet for early finishers: word searches, crosswords, word scrambles and crack-the-code math pages. Every page is about testing season and the end of the school year, with two levels so every student in 3rd, 4th or 5th grade has a page that fits.",
+      "page_url": "https://earlyfinisherlab.github.io/p/after-testing-puzzle-packet-g35.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/After-State-Testing-Activities-End-of-Year-Word-Search-Math-Puzzles-Grades-3-5-18963240?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "winter-rebus-puzzles-g35",
