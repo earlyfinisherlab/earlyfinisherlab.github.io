@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 497,
+  "count": 499,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -6562,6 +6562,22 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/End-of-Year-Math-Review-Games-Bundle-I-Have-Who-Has-3rd-4th-5th-Grade-18964312?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "multiplication-bingo-g34",
+      "title": "Multiplication Bingo Game | Multiplication Facts 1-12 | 3rd & 4th Grade Math",
+      "type": "Math bingo games",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 79,
+      "standards": [
+        "3.OA.C.7"
+      ],
+      "listed_on": "2026-12-28",
+      "summary": "A whole-class multiplication bingo game for 3rd and 4th grade. The caller reads \"6 times 8\", students solve it and cover 48 - if it is on their board. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/multiplication-bingo-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Multiplication-Bingo-Game-Multiplication-Facts-1-12-3rd-4th-Grade-Math-19008431?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "math-mazes-multiplication-facts-g3",
       "title": "Math Mazes Multiplication Facts | 3rd Grade Multiplication Worksheets",
       "type": "Self-checking math mazes",
@@ -6640,6 +6656,23 @@
       "summary": "Self-checking math mazes: add & Subtract Within 10,000, 4th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
       "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-add-subtract-within-10000-g4.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Math-Mazes-Multi-Digit-Addition-and-Subtraction-4th-Grade-Worksheets-18018964?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "math-mazes-adding-subtracting-fractions-g4",
+      "title": "Adding and Subtracting Fractions Mazes | Like Denominators 4th Grade Worksheets",
+      "type": "Self-checking math mazes",
+      "grades": "Grade 4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 34,
+      "standards": [
+        "4.NF.B.3a",
+        "4.NF.B.3c"
+      ],
+      "listed_on": "2026-12-28",
+      "summary": "Self-checking math mazes: Adding & Subtracting Fractions, 4th Grade. Students start at the green box, solve the problem, and find the answer in a box next to it - up, down, left or right. A wrong answer leads the wrong way, so the maze checks itself.",
+      "page_url": "https://earlyfinisherlab.github.io/p/math-mazes-adding-subtracting-fractions-g4.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Adding-and-Subtracting-Fractions-Mazes-Like-Denominators-4th-Grade-Worksheets-19008423?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "math-mazes-division-1-digit-divisors-g4",
