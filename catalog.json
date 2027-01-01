@@ -3,7 +3,7 @@
   "store_url": "https://www.teacherspayteachers.com/store/early-finisher-lab",
   "site_url": "https://earlyfinisherlab.github.io/",
   "description": "Printable no-prep puzzle packs for early finishers, enrichment groups and emergency sub plans -- logic grid puzzles, math crossword (cross-number) puzzles and cryptograms for grades 2 to 6. Every pack ships with a complete answer key, and every clue is re-solved by an independent program before it goes on sale.",
-  "count": 499,
+  "count": 504,
   "resources": [
     {
       "sku": "art-show-crossnumber-g2",
@@ -6562,6 +6562,78 @@
       "buy_url": "https://www.teacherspayteachers.com/Product/End-of-Year-Math-Review-Games-Bundle-I-Have-Who-Has-3rd-4th-5th-Grade-18964312?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
+      "sku": "addition-subtraction-bingo-g12",
+      "title": "Addition and Subtraction Bingo Game | Within 20 and 100 | 1st & 2nd Grade Math",
+      "type": "Math bingo games",
+      "grades": "Grades 1-2",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 78,
+      "standards": [
+        "1.OA.C.6",
+        "2.OA.B.2",
+        "1.NBT.C.4",
+        "2.NBT.B.5"
+      ],
+      "listed_on": "2027-01-02",
+      "summary": "A whole-class addition & subtraction bingo game for 1st and 2nd grade. The caller reads \"8 plus 5\", students solve it and cover 13 - if it is on their board. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/addition-subtraction-bingo-g12.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Addition-and-Subtraction-Bingo-Game-Within-20-and-100-1st-2nd-Grade-Math-19075571?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "money-bingo-g23",
+      "title": "Money Bingo Game | Counting Coins and Bills | 2nd & 3rd Grade Math",
+      "type": "Math bingo games",
+      "grades": "Grades 2-3",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 80,
+      "standards": [
+        "2.MD.C.8"
+      ],
+      "listed_on": "2027-01-02",
+      "summary": "A whole-class money bingo game for 2nd and 3rd grade. Level 1 boards are sets of coins: the caller says \"forty-one cents\" and students count the coins to find it. Level 2 boards are amounts: the caller reads the bills and coins and students add them up. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/money-bingo-g23.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Money-Bingo-Game-Counting-Coins-and-Bills-2nd-3rd-Grade-Math-19075619?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "division-bingo-g34",
+      "title": "Division Bingo Game | Within 100 and With Remainders | 3rd & 4th Grade Math",
+      "type": "Math bingo games",
+      "grades": "Grades 3-4",
+      "subject": "Basic Operations",
+      "price_usd": 3.99,
+      "pages": 79,
+      "standards": [
+        "3.OA.C.7",
+        "4.NBT.B.6"
+      ],
+      "listed_on": "2027-01-02",
+      "summary": "A whole-class division bingo game for 3rd and 4th grade. The caller reads \"56 divided by 7\", students solve it and cover 8 - if it is on their board. Level 2 answers have remainders, like 7 R2. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/division-bingo-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Division-Bingo-Game-Within-100-and-With-Remainders-3rd-4th-Grade-Math-19075595?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "fraction-bingo-g34",
+      "title": "Fraction Bingo Game | Identify and Simplify Fractions | 3rd & 4th Grade Math",
+      "type": "Math bingo games",
+      "grades": "Grades 3-4",
+      "subject": [
+        "Fractions"
+      ],
+      "price_usd": 3.99,
+      "pages": 78,
+      "standards": [
+        "3.NF.A.1",
+        "3.NF.A.3",
+        "4.NF.A.1"
+      ],
+      "listed_on": "2027-01-02",
+      "summary": "A whole-class fraction bingo game for 3rd and 4th grade. Level 1 boards are pictures: the caller says \"three fourths\" and students find the shape that shows it. Level 2 boards are fractions in simplest form: the caller says \"six eighths\" and students cover 3/4. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/fraction-bingo-g34.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Fraction-Bingo-Game-Identify-and-Simplify-Fractions-3rd-4th-Grade-Math-19075609?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
       "sku": "multiplication-bingo-g34",
       "title": "Multiplication Bingo Game | Multiplication Facts 1-12 | 3rd & 4th Grade Math",
       "type": "Math bingo games",
@@ -6576,6 +6648,25 @@
       "summary": "A whole-class multiplication bingo game for 3rd and 4th grade. The caller reads \"6 times 8\", students solve it and cover 48 - if it is on their board. Two levels, 60 different boards, and a one-page check for every win.",
       "page_url": "https://earlyfinisherlab.github.io/p/multiplication-bingo-g34.html",
       "buy_url": "https://www.teacherspayteachers.com/Product/Multiplication-Bingo-Game-Multiplication-Facts-1-12-3rd-4th-Grade-Math-19008431?utm_source=catalog&utm_campaign=catalog-json"
+    },
+    {
+      "sku": "decimal-bingo-g45",
+      "title": "Decimal Bingo Game | Tenths and Hundredths, Add & Subtract | 4th 5th Grade",
+      "type": "Math bingo games",
+      "grades": "Grades 4-5",
+      "subject": [
+        "Decimals"
+      ],
+      "price_usd": 3.99,
+      "pages": 80,
+      "standards": [
+        "4.NF.C.6",
+        "5.NBT.B.7"
+      ],
+      "listed_on": "2027-01-02",
+      "summary": "A whole-class decimal bingo game for 4th and 5th grade. Level 1: the caller reads \"seven tenths\" or 45/100 and students cover the decimal. Level 2: students add or subtract, then find the answer. Two levels, 60 different boards, and a one-page check for every win.",
+      "page_url": "https://earlyfinisherlab.github.io/p/decimal-bingo-g45.html",
+      "buy_url": "https://www.teacherspayteachers.com/Product/Decimal-Bingo-Game-Tenths-and-Hundredths-Add-Subtract-4th-5th-Grade-19075585?utm_source=catalog&utm_campaign=catalog-json"
     },
     {
       "sku": "math-mazes-multiplication-facts-g3",
